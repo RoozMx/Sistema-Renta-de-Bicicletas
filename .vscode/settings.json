@@ -1,0 +1,10 @@
+{
+    "java.project.sourcePaths": [
+        "Bicicletas/src",
+        "Bicicletas"
+    ],
+    "java.project.referencedLibraries": [
+        "lib/**/*.jar",
+        "Bicicletas/lib/mysql-connector-j-9.7.0/mysql-connector-j-9.7.0.jar"
+    ]
+}
